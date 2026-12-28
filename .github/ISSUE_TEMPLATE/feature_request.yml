@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest a new keyboard layout, voice feature, or improvement for Zonu Voice
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your idea to make **Zonu Voice** even better!
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      description: A clear and concise description of the feature or language layout you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe your typing, dictation, or workflow use case.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution or behavior
+      description: How would you expect this feature to work on Desktop and/or Android?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Additional context
+      description: Add any screenshots, layout charts, links, or examples.

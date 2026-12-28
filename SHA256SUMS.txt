@@ -1,0 +1,10 @@
+# Official SHA-256 checksums for Zonu Voice v0.1.0 release binaries
+# Checksums will be published here and in https://voice.zonu.win/version.json upon release publication.
+#
+# Verify locally on Windows (PowerShell):
+#   Get-FileHash .\zonu-voice-standalone.exe -Algorithm SHA256
+#   Get-FileHash .\zonu-voice-setup.exe -Algorithm SHA256
+#   Get-FileHash .\zonu-voice.msi -Algorithm SHA256
+#
+# Verify locally on Linux / macOS:
+#   sha256sum Zonu-Voice-0.1.0-Android.apk

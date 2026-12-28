@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website
+    url: https://voice.zonu.win/
+    about: Visit the official Zonu Voice homepage, live preview, and download portal.
+  - name: User Guide & Docs
+    url: https://voice.zonu.win/guide
+    about: Complete guide explaining every workspace, keyboard layout, voice timer, and shortcut in Zonu Voice.
+  - name: Email Support & Security Reports
+    url: mailto:info@zonu.win
+    about: Contact Zonu.Win directly for support, licensing, or private security disclosures.

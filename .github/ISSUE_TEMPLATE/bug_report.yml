@@ -1,0 +1,75 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Zonu Voice
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Zonu Voice**! Please check the [User Guide](https://voice.zonu.win/guide) before filing an issue. For security vulnerabilities, email **info@zonu.win** instead.
+  - type: input
+    id: version
+    attributes:
+      label: Zonu Voice Version
+      placeholder: "e.g., 0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Platform & Package Type
+      options:
+        - Windows Setup Installer (.exe)
+        - Windows MSI Installer (.msi)
+        - Windows Standalone Portable (.exe)
+        - Android App & IME (.apk)
+        - Mobile Web Companion (Browser)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS Version
+      placeholder: "e.g., Windows 11 24H2 (x64) or Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Physical Keyboard Remapping
+        - Virtual Keyboard / Layouts
+        - Voice Typing / Auto-Stop Mic Timer
+        - Floating Keyboard / Only Voice Pill
+        - Same Wi-Fi Connect (Phone-to-PC LAN Bridge)
+        - System Tray / Global Shortcuts
+        - Android IME / Permissions
+        - UI / Theme / Other
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear summary of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Zonu Voice
+        2. Select layout / mode '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or error details
+      description: Paste any error messages or attach screenshots (remove any personal info first).
