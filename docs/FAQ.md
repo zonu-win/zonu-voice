@@ -55,10 +55,10 @@ Yes. Once paired over Same Wi-Fi, clicking the microphone button in any PC mode 
 Strictly never. Zonu Voice has zero keystroke logging, zero analytics SDKs, and zero Zonu cloud servers. Local LAN pairing stays inside your home/office Wi-Fi router, and speech recognition uses only your OS/browser provider (or Android 12+ on-device recognition) — never Zonu servers.
 
 ### 13. How do I verify my downloaded Zonu Voice installer is authentic?
-Use the built-in Local Browser SHA-256 Verifier on [https://voice.zonu.win/download](https://voice.zonu.win/download) (or run PowerShell `Get-FileHash`) and compare the digest against [`SHA256SUMS.txt`](../SHA256SUMS.txt) or `/version.json`. Everything hashes inside browser memory with `0 bytes` uploaded.
+Use the built-in Local Browser SHA-256 Verifier on the [Official Download Page](https://voice.zonu.win/download) — or run `Get-FileHash` (Windows), `shasum -a 256` (macOS), or `sha256sum` (Linux) — and compare the digest against [`SHA256SUMS.txt`](../SHA256SUMS.txt) or the [Official Release Manifest](https://voice.zonu.win/version.json). Everything hashes inside browser memory with `0 bytes` uploaded.
 
 ### 14. Which platforms are supported right now?
-Zonu Voice targets **Windows 10/11 x64** (Setup `.exe`, MSI `.msi`, and Standalone `.exe`) and **Android 10+** (Universal APK), with **macOS Universal** and **Linux AppImage/DEB/RPM** on the roadmap.
+Zonu Voice `v0.1.0` ships official native packages for **Windows 10/11 (`x64`)** (Setup `.exe`, MSI `.msi`, Portable `.exe`), **macOS Universal** (Apple Silicon & Intel `.dmg`), **Linux (`x64`)** (`.deb`, `.rpm`, `.AppImage`), and **Android 10+** (Universal `.apk`), plus the zero-install **Mobile Web Companion** for Android and iOS browsers over Same Wi-Fi. Download from either the [Official Download Page](https://voice.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-voice/releases).
 
 ### 15. Can I install Zonu Voice in my school, office, or commercial workspace?
 Yes. Zonu Voice is **100% free forever** for personal, academic, studio, and commercial use on unlimited devices. You may share unmodified official installers with matching SHA-256 checksums, while selling or rebranding modified copies is not permitted without written permission.

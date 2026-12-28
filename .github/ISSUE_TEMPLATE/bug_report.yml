@@ -21,8 +21,12 @@ body:
       options:
         - Windows Setup Installer (.exe)
         - Windows MSI Installer (.msi)
-        - Windows Standalone Portable (.exe)
-        - Android App & IME (.apk)
+        - Windows Portable (.exe)
+        - macOS Universal (.dmg)
+        - Linux Debian / Ubuntu (.deb)
+        - Linux Fedora / RHEL (.rpm)
+        - Linux Portable (.AppImage)
+        - Android Universal App & IME (.apk)
         - Mobile Web Companion (Browser)
     validations:
       required: true
@@ -30,7 +34,7 @@ body:
     id: os
     attributes:
       label: OS Version
-      placeholder: "e.g., Windows 11 24H2 (x64) or Android 14"
+      placeholder: "e.g., Windows 11 24H2, macOS 15 (Apple Silicon), Ubuntu 24.04 x64, or Android 14"
     validations:
       required: true
   - type: dropdown

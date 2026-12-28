@@ -6,12 +6,35 @@
 
 ## 4-Stage Input & Voice Signal Pipeline
 
-```text
-[1. Input Capture]               [2. Rust & Speech Core]            [3. Tauri v2 Native Shell]        [4. Instant Text Output]
-- Physical Keyboard Hook  --->   - Multi-Script Mapper       --->   - WebView2 / Android WebView  --> - Unicode Bangla/Hindi/EN
-- Virtual Touch Grid             - Context Conjunct Engine          - 8-Edge Floating Keyboard        - Active OS Cursor / Editor
-- PC / Phone Microphone          - Auto-Stop Mic Timer              - 5s Auto-Hide Only Voice Pill    - Zero Cloud Storage
-- Same Wi-Fi LAN Packet          - std::net LAN HTTP/JSON           - System Tray & 6 Global Hotkeys  - Zero Telemetry
+```mermaid
+flowchart LR
+  subgraph IN["1. Input Capture"]
+    I1["Physical Keyboard Hook"]
+    I2["Virtual Touch Grid"]
+    I3["PC / Phone Microphone"]
+    I4["Same Wi-Fi LAN Packet"]
+  end
+
+  subgraph CORE["2. Rust & Speech Core"]
+    C1["Multi-Script Mapper (6 Layouts)"]
+    C2["Context Conjunct & Suggestion Engine"]
+    C3["Auto-Stop Mic Timer"]
+    C4["std::net LAN HTTP/JSON Bridge"]
+  end
+
+  subgraph SHELL["3. Tauri v2 Native Shell"]
+    S1["WebView2 / WKWebView / WebKitGTK / Android WebView"]
+    S2["8-Edge Floating Keyboard & 5s Only Voice Pill"]
+    S3["System Tray & 6 Global Hotkeys"]
+  end
+
+  subgraph OUT["4. Instant Text Output"]
+    O1["Unicode Bangla / Hindi / English"]
+    O2["Active OS Cursor / Any App"]
+    O3["Zero Cloud Storage & Zero Telemetry"]
+  end
+
+  IN --> CORE --> SHELL --> OUT
 ```
 
 ---
@@ -21,11 +44,11 @@
 | Module | Layer | Responsibility |
 | --- | --- | --- |
 | **Multi-Script Layout Engine** | Rust + TypeScript | Physical & Virtual layouts for English, Bangla (Classic, Unicode, Phonetic), and Hindi (Classic, Phonetic). |
-| **System Keyboard Hook & Injector** | Rust (Win32) | Low-level Windows physical key interception, global shortcut detection, and Unicode `SendInput` text injection. |
+| **System Keyboard Hook & Injector** | Rust (Win32 / Native) | Low-level desktop physical key interception, global shortcut detection, and Unicode text injection. |
 | **Context-Aware Conjunct & Suggestion Core** | Rust + TypeScript | Dynamic vowel signs, conjunct hints, and offline localized next-word predictions. |
-| **OS & On-Device Speech Bridge** | WebSpeech / Android | Connects to OS/browser speech recognition and Android 12+ on-device offline speech packs (Whisper/Vosk planned). |
+| **OS & On-Device Speech Bridge** | WebSpeech / Android | Connects to OS/browser speech recognition and Android 12+ on-device offline speech packs (bundled desktop Whisper/Vosk planned). |
 | **Same Wi-Fi LAN Bridge** | Rust (`std::net`) | Lightweight local HTTP/JSON server (port `47821`) with QR handshake, embedded Mobile Web Companion, and bidirectional mic control. |
-| **Window, Tray & Single-Instance Core** | Rust + Tauri v2 | Per-user Win32 named mutex + loopback wake socket, zero-flash autostart, per-mode window position memory, and System Tray menu. |
+| **Window, Tray & Single-Instance Core** | Rust + Tauri v2 | Per-user single-instance guard, zero-flash autostart, per-mode window position memory, and System Tray menu. |
 | **External Link & Integrity Guard** | Rust (Win32 + SHA-256) | Safe `ShellExecuteW` URL launching on Windows and runtime SHA-256 verification for official Zonu.Win donation destinations. |
 
 ---
@@ -39,7 +62,7 @@
 | **OS / Browser Speech Recognition** | Device OS / Browser API | OS speech provider only (never Zonu) | None (`0 bytes`) |
 | **Same Wi-Fi Phone-to-PC Bridge** | Private Local Wi-Fi LAN | Local router HTTP/JSON only | None (`0 bytes`) |
 | **Engine Settings & Shortcuts** | Local Device Storage | None | None (`0 bytes`) |
-| **Manual Update Check** | User-triggered only | `GET https://voice.zonu.win/version.json` | None (`0 bytes`) |
+| **Update Manifest Check** | Client-side comparison | Static `GET /version.json` only (zero user IDs) | None (`0 bytes`) |
 | **Website SHA-256 Verifier** | Browser WebCrypto RAM | `0 bytes` uploaded | None (`0 bytes`) |
 
 ---
@@ -47,5 +70,5 @@
 ## Build & Performance Profile
 
 - **Release Cargo Profile:** `opt-level = "z"`, `lto = true`, `codegen-units = 1`, `panic = "abort"`, `strip = true`.
-- **Memory Discipline:** Trims working set when minimized to the Windows System Tray and constrains WebView2 heap headroom so background footprint stays minimal.
-- **No Electron Overhead:** Uses native Windows WebView2 and Android WebView, keeping standalone binaries compact (~3.5 MB on Windows x64).
+- **Memory Discipline:** Trims working set when minimized to the System Tray and constrains WebView heap headroom so background footprint stays minimal.
+- **No Electron Overhead:** Uses native system webviews — **WebView2** (Windows), **WKWebView** (macOS), **WebKitGTK** (Linux), and **Android WebView** — keeping installers ultra-compact (1.62 MB–3.99 MB on desktop).

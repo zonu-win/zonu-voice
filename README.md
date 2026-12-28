@@ -13,7 +13,7 @@
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[What Is Zonu Voice?](#what-is-zonu-voice) · [Use Cases](#what-can-you-use-zonu-voice-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Install & Verify](#quick-install--integrity-verification) · [Shortcuts](#global-desktop-shortcuts) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-voice/discussions) · [Official Website](https://voice.zonu.win/)
+[What Is Zonu Voice?](#what-is-zonu-voice) · [Use Cases](#what-can-you-use-zonu-voice-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Why Zonu Voice?](#why-zonu-voice) · [Architecture](#how-it-works) · [Quick Start](#quick-start-3-steps) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-voice/discussions) · [Official Website](https://voice.zonu.win/)
 
 <br />
 
@@ -24,7 +24,7 @@
 ---
 
 > [!NOTE]
-> **Official Distribution Repository:** This repository hosts official **Zonu Voice** compiled releases, full documentation, SHA-256 verification checksums, and community issue tracking only. **Zonu Voice** is **100% Freeware** — free forever for personal, academic, studio, and commercial use, with **zero ads, zero telemetry, and zero keystroke logging**. Source code is closed and not distributed here.
+> **Official Distribution Repository:** This repository hosts official **Zonu Voice** compiled releases, full documentation, SHA-256 verification checksums, and community issue tracking only. **Zonu Voice** is **100% Freeware** — free forever for personal, educational, studio, and commercial use, with **zero ads, zero telemetry, and zero keystroke logging**. Source code is closed and not distributed here.
 
 ---
 
@@ -55,6 +55,7 @@ Designed as a true **cross-platform ecosystem** for **Windows 10/11 (`x64`)**, *
 | **PC Users Without a Desktop Microphone**<br /><sub>Phone-to-PC Same Wi-Fi Voice</sub> | Scan the PC QR code from your Android phone on the same Wi-Fi router (or open the Mobile Web Companion) and dictate straight into Word, Docs, WhatsApp Web, or browsers with zero cloud lag. |
 | **Hands-Free Dictation & Note-Taking**<br /><sub>Only Voice Floating Pill</sub> | Collapse the app into a slim floating mic capsule with 5-second auto-hiding controls, **Continuous Voice Listening**, and **Auto-Stop Mic Timer** so the mic never stays open unintentionally. |
 | **Touchscreens, Tablets & Accessibility**<br /><sub>Floating Virtual Keyboard</sub> | Detach a resizable on-screen keyboard with **Double-Tap Shift-Lock**, fixed-height Number Pad, cursor arrow pad, and clipboard history while the main app stays minimized in the System Tray. |
+| **Students, Offices & Shared Workstations**<br /><sub>Zero-Install Portable & MSI</sub> | Run the **Standalone Portable `.exe`** from any USB drive or deploy the native **`.msi`**, **`.dmg`**, **`.deb`**, or **`.rpm`** across labs and offices with zero accounts or telemetry. |
 | **Android Daily Typing & Dictation**<br /><sub>Dedicated Android IME</sub> | Use Zonu Voice as your Android system keyboard with compact Bangla/Hindi/English grids and a long-press **Curved 3-Action Voice Arc** (Close, Backspace, Expand). |
 
 > Explore step-by-step workflows for every scenario in [`docs/USE_CASES.md`](./docs/USE_CASES.md).
@@ -63,7 +64,10 @@ Designed as a true **cross-platform ecosystem** for **Windows 10/11 (`x64`)**, *
 
 ## Cross-Platform Downloads & Availability
 
-Download official, unmodified releases from the [Official Download Page](https://voice.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-voice/releases).
+Choose either official source to download unmodified, SHA-256 verified releases:
+
+- **Option 1 — [Official Website Download Portal](https://voice.zonu.win/download):** Global edge downloads with an interactive local browser SHA-256 verifier (0 bytes uploaded).
+- **Option 2 — [GitHub Releases](https://github.com/zonu-win/zonu-voice/releases):** Direct release binaries and [`SHA256SUMS.txt`](./SHA256SUMS.txt) hosted on GitHub.
 
 ### Supported Platforms
 
@@ -77,41 +81,42 @@ Download official, unmodified releases from the [Official Download Page](https:/
 
 ### Official `v0.1.0` Packages & SHA-256 Checksums
 
-| Platform & Edition | Filename | Size | SHA-256 Checksum |
-| --- | --- | --- | --- |
-| **Windows Setup (`.exe`)** | [`Zonu-Voice-0.1.0-Windows-x64-Setup.exe`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64-Setup.exe) | 1.62 MB<br /><sub>1,700,807 bytes</sub> | `0DAAA4679042FC29C31130848C39955B94BEA37C0CD9046CB71E99646A729C28` |
-| **Windows MSI (`.msi`)** | [`Zonu-Voice-0.1.0-Windows-x64.msi`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64.msi) | 2.09 MB<br /><sub>2,187,264 bytes</sub> | `D356B9E65FA1C916D0EF8B6E6E2CAFF95E0761726773D7B5E96D74B12EFD610F` |
-| **Windows Portable (`.exe`)** | [`Zonu-Voice-0.1.0-Windows-x64-Portable.exe`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64-Portable.exe) | 3.47 MB<br /><sub>3,635,200 bytes</sub> | `DC07526514CEE3F26A21858A115F5E5240772C1F790178E9FD9055A7047AD9B0` |
-| **macOS Universal (`.dmg`)** | [`Zonu-Voice-0.1.0-macOS-Universal.dmg`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-macOS-Universal.dmg) | 3.99 MB<br /><sub>4,187,799 bytes</sub> | `3FA4948D2D45F8D97305C982A83DCBE6FEEF2565AD8802300F9E6D565547A2DE` |
-| **Linux Debian / Ubuntu (`.deb`)** | [`Zonu-Voice-0.1.0-Linux-x64.deb`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.deb) | 2.18 MB<br /><sub>2,285,650 bytes</sub> | `5CF5EB87D2A6EE1199195EA9F7F16FCE98A8DC56776B29126E044B2368E8F6E8` |
-| **Linux Fedora / RHEL (`.rpm`)** | [`Zonu-Voice-0.1.0-Linux-x64.rpm`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.rpm) | 2.18 MB<br /><sub>2,290,618 bytes</sub> | `7B0AB98F1A3B760BC835E3663AAF6D671D0B822722176DE55B3400C888A7BBEF` |
-| **Linux Portable (`.AppImage`)** | [`Zonu-Voice-0.1.0-Linux-x64.AppImage`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.AppImage) | 77.25 MB<br /><sub>81,005,048 bytes</sub> | `37503443F124A1510792E4D7A09D4AD9A4299BE1F4694B1F2E9418A4C059B73F` |
-| **Android Universal (`.apk`)** | [`Zonu-Voice-0.1.0-Android.apk`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Android.apk) | 14.19 MB<br /><sub>14,884,743 bytes</sub> | `0EFAE361CAB1C7E17E36738D30BCF89A013B9ACDF66BBD80D057CB7C0D41B169` |
-| **Checksums Manifest** | [`SHA256SUMS.txt`](./SHA256SUMS.txt) | 873 bytes | Official SHA-256 manifest for all 8 release packages |
+| Platform & Edition | GitHub Release | Website Mirror | Size | SHA-256 Checksum |
+| --- | --- | :---: | --- | --- |
+| **Windows Setup (`.exe`)** | [`Zonu-Voice-0.1.0-Windows-x64-Setup.exe`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64-Setup.exe) | [Website](https://voice.zonu.win/download) | 1.62 MB<br /><sub>1,700,807 bytes</sub> | `0DAAA4679042FC29C31130848C39955B94BEA37C0CD9046CB71E99646A729C28` |
+| **Windows MSI (`.msi`)** | [`Zonu-Voice-0.1.0-Windows-x64.msi`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64.msi) | [Website](https://voice.zonu.win/download) | 2.09 MB<br /><sub>2,187,264 bytes</sub> | `D356B9E65FA1C916D0EF8B6E6E2CAFF95E0761726773D7B5E96D74B12EFD610F` |
+| **Windows Portable (`.exe`)** | [`Zonu-Voice-0.1.0-Windows-x64-Portable.exe`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Windows-x64-Portable.exe) | [Website](https://voice.zonu.win/download) | 3.47 MB<br /><sub>3,635,200 bytes</sub> | `DC07526514CEE3F26A21858A115F5E5240772C1F790178E9FD9055A7047AD9B0` |
+| **macOS Universal (`.dmg`)** | [`Zonu-Voice-0.1.0-macOS-Universal.dmg`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-macOS-Universal.dmg) | [Website](https://voice.zonu.win/download) | 3.99 MB<br /><sub>4,187,799 bytes</sub> | `3FA4948D2D45F8D97305C982A83DCBE6FEEF2565AD8802300F9E6D565547A2DE` |
+| **Linux Debian / Ubuntu (`.deb`)** | [`Zonu-Voice-0.1.0-Linux-x64.deb`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.deb) | [Website](https://voice.zonu.win/download) | 2.18 MB<br /><sub>2,285,650 bytes</sub> | `5CF5EB87D2A6EE1199195EA9F7F16FCE98A8DC56776B29126E044B2368E8F6E8` |
+| **Linux Fedora / RHEL (`.rpm`)** | [`Zonu-Voice-0.1.0-Linux-x64.rpm`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.rpm) | [Website](https://voice.zonu.win/download) | 2.18 MB<br /><sub>2,290,618 bytes</sub> | `7B0AB98F1A3B760BC835E3663AAF6D671D0B822722176DE55B3400C888A7BBEF` |
+| **Linux Portable (`.AppImage`)** | [`Zonu-Voice-0.1.0-Linux-x64.AppImage`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Linux-x64.AppImage) | [Website](https://voice.zonu.win/download) | 77.25 MB<br /><sub>81,005,048 bytes</sub> | `37503443F124A1510792E4D7A09D4AD9A4299BE1F4694B1F2E9418A4C059B73F` |
+| **Android Universal (`.apk`)** | [`Zonu-Voice-0.1.0-Android.apk`](https://github.com/zonu-win/zonu-voice/releases/download/v0.1.0/Zonu-Voice-0.1.0-Android.apk) | [Website](https://voice.zonu.win/download) | 14.19 MB<br /><sub>14,884,743 bytes</sub> | `0EFAE361CAB1C7E17E36738D30BCF89A013B9ACDF66BBD80D057CB7C0D41B169` |
 
----
+<details>
+<summary><b>Verify Binary Integrity (Windows, macOS &amp; Linux SHA-256 Check)</b></summary>
 
-## Quick Install & Integrity Verification
+<br />
 
-- **Windows:** Run `Zonu-Voice-0.1.0-Windows-x64-Setup.exe` (or `Zonu-Voice-0.1.0-Windows-x64.msi`), or launch `Zonu-Voice-0.1.0-Windows-x64-Portable.exe` directly with zero installation.
-- **macOS:** Open `Zonu-Voice-0.1.0-macOS-Universal.dmg` and drag **Zonu Voice** into your **Applications** folder (supports Apple Silicon M1–M4 and Intel).
-- **Linux:** Install via `sudo apt install ./Zonu-Voice-0.1.0-Linux-x64.deb` (Ubuntu/Debian), `sudo dnf install ./Zonu-Voice-0.1.0-Linux-x64.rpm` (Fedora/RHEL), or run `chmod +x Zonu-Voice-0.1.0-Linux-x64.AppImage && ./Zonu-Voice-0.1.0-Linux-x64.AppImage` on any x64 distro.
-- **Android:** Install `Zonu-Voice-0.1.0-Android.apk` (Android 10+ Universal — signed with our permanent release keystore), then enable **Zonu Voice** under **System → Languages & Input**.
+Compare the hash output against [`SHA256SUMS.txt`](./SHA256SUMS.txt) or the [Official Release Manifest](https://voice.zonu.win/version.json):
 
 ```powershell
 # Windows (PowerShell)
 Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64.msi -Algorithm SHA256
+Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64-Portable.exe -Algorithm SHA256
 ```
 
 ```bash
 # macOS
 shasum -a 256 Zonu-Voice-0.1.0-macOS-Universal.dmg
 
-# Linux
-sha256sum -c SHA256SUMS.txt
+# Linux / Android APK
+sha256sum Zonu-Voice-0.1.0-Linux-x64.deb Zonu-Voice-0.1.0-Linux-x64.rpm Zonu-Voice-0.1.0-Linux-x64.AppImage Zonu-Voice-0.1.0-Android.apk
 ```
 
-> You can also drag-and-drop any downloaded package into the zero-upload local WebCrypto SHA-256 verifier on the [Official Download Page](https://voice.zonu.win/download) (0 bytes uploaded).
+Or drag and drop any downloaded file into the zero-upload local WebCrypto verifier on the [Official Download Page](https://voice.zonu.win/download).
+
+</details>
 
 ---
 
@@ -179,11 +184,90 @@ Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Con
   </tr>
 </table>
 
+<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 8-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
+
+---
+
+## Why Zonu Voice?
+
+| Capability | **Zonu Voice** | Paid Typing Suites | OS Built-In OSK / Dictation | Cloud Phone-Mic Apps |
+| --- | :---: | :---: | :---: | :---: |
+| **Bangla + Hindi + English (6 Layouts)** | Yes (Physical & Virtual) | Usually 1 language | Limited layouts | No |
+| **8-Direction Resizable Floating Keyboard** | Yes (with Tray docking) | Rare | Basic fixed OSK | No |
+| **Slim Only Voice Floating Pill** | Yes (5s auto-hide) | No | Basic bar | No |
+| **Same Wi-Fi Phone-to-PC Voice Bridge** | Yes (QR + Web Companion) | No | No | Often cloud/drivers |
+| **Auto-Stop Mic Timer (`1–300s`)** | Yes (Settings + Toolbar) | No | No | Rare |
+| **Cross-Platform (Win / Mac / Linux / Android)** | Yes (`v0.1.0` live) | Mostly Windows only | OS-locked | Partial |
+| **Zero Telemetry & Zero Keystroke Logging** | Yes | Varies | OS telemetry | Often ad-supported |
+| **Cost** | **$0 Forever (Freeware)** | Paid / Trial | OS-bundled | Freemium / Ads |
+
+---
+
+## Complete Feature Overview (All 8 Modules)
+
+| Module | What It Does |
+| --- | --- |
+| **1. Voice & Keyboard Workspace** | Primary multi-script editor with 6 Physical & Virtual layouts (**English**, **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, **Hindi Phonetic**), context-aware conjuncts, localized next-word suggestions, double-tap **Shift-Lock**, fixed-height Number Pad, emoji/symbols, clipboard history, and text-editing cursor pad. |
+| **2. Only Voice Floating Pill** | Ultra-slim floating microphone capsule on desktop (5-second auto-hiding controls + one-click System Tray button) and mobile long-press **Curved 3-Action Voice Arc** (**Close**, **Backspace**, **Expand**). |
+| **3. Same Wi-Fi Connect (LAN Bridge)** | Embedded Rust `std::net` local HTTP/JSON server (port `47821`) with instant QR code pairing, zero-install **Mobile Web Companion** for Android & iOS browsers, and bidirectional PC-to-phone mic control with optional **Same Wi-Fi Only (LAN Lock)**. |
+| **4. Android Companion & IME** | Native Android 10+ Universal app & system IME with touch-compact Bangla/Hindi/English grids, 2-step IME setup wizard, Android 12+ on-device offline speech fallback, and low-power mobile engine. |
+| **5. Floating Virtual Keyboard** | Detachable, 8-direction resizable desktop keyboard overlay with **Minimize App & Keep Keyboard** so you can type into any external application while the main dashboard stays in the System Tray. |
+| **6. Sub-Tabbed Engine Settings** | 5 organized tabs covering **Default & Permissions**, **Keyboard & Layouts**, **Voice & Mic Timer** (Continuous Listening, Mic Sound, Auto-Stop Timer), **System & Wi-Fi** (Day/Dark theme, Autostart, Tray, LAN Lock), and **6 Global Desktop Shortcuts**. |
+| **7. Built-In About & Offline Guide** | Embedded offline User Guide, Privacy Policy, Freeware License terms, live Rust + Tauri v2 runtime diagnostics, SHA-256 verified voluntary donation details, and release update checker. |
+| **8. Security & Privacy Core** | Zero keystroke logging, zero analytics SDKs, zero Zonu cloud servers, Win32 `ShellExecuteW` safe URL launching, per-user single-instance mutex, and SHA-256 verified multi-platform releases. |
+
+---
+
+## How It Works
+
+```mermaid
+flowchart LR
+  subgraph PC["Your Desktop PC (Windows / macOS / Linux)"]
+    K["Physical & Virtual\n6-Layout Engine"]
+    R["Rust Core\n(Hook + Injector + LAN Server)"]
+    OV["Floating Keyboard &\nOnly Voice Pill"]
+    LAN["Local Wi-Fi Bridge\n(HTTP/JSON Port 47821)"]
+  end
+
+  PH["Android App / IME\nor Mobile Web Browser"]
+  OS["OS / On-Device\nSpeech Engine"]
+  APP["Any Active App\n(Word, Browser, Chat, IDE)"]
+
+  K --> R
+  OV --> R
+  R --> APP
+  PH <-->|"Same Wi-Fi LAN Only\n(QR Pairing · 0 Cloud)"| LAN
+  LAN <--> R
+  PH -. "Dictation" .-> OS
+  R -. "Desktop Dictation" .-> OS
+```
+
+> Deep dive into the Rust native hook, Tauri v2 shell, Same Wi-Fi LAN bridge, and privacy matrix in [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
+
+---
+
+## Quick Start (3 Steps)
+
+### Type in Bangla, Hindi & English on Desktop
+1. Launch **Zonu Voice** and choose your active layouts under **Engine Settings → Keyboard & Layouts**.
+2. Minimize to the **System Tray** (`Ctrl+Alt+T`) or detach the **Floating Keyboard** (`Ctrl+Alt+F`).
+3. Press `Ctrl+Alt+L` inside any app to cycle layouts, or `Ctrl+Alt+M` to start/stop voice typing.
+
+### Use Your Android Phone as a Wireless PC Microphone
+1. Connect your PC and phone to the **same local Wi-Fi router**.
+2. Open **Same Wi-Fi Connect** on your PC to display the local QR code and pairing code.
+3. Scan the QR code with the **Zonu Voice Android app** (or open the **Mobile Web Companion** URL in any mobile browser) and dictate straight into your PC cursor.
+
+### Set Up Zonu Voice Keyboard on Android
+1. Install `Zonu-Voice-0.1.0-Android.apk` and open **Engine Settings → Default & Permissions**.
+2. Tap **Enable Zonu Voice IME** and **Select as Default Keyboard**.
+3. Type across any app, or **long-press the Mic key** for the slim **Curved 3-Action Voice Arc**.
+
 ---
 
 ## Global Desktop Shortcuts
 
-All 6 global desktop shortcuts work system-wide (including while minimized to the **Windows System Tray**) and can be customized anytime in **Engine Settings → Keyboard Shortcuts**:
+All 6 global desktop shortcuts work system-wide (including while minimized to the **System Tray**) and can be customized anytime in **Engine Settings → Keyboard Shortcuts**:
 
 | Shortcut (Default) | Action |
 | --- | --- |
@@ -196,20 +280,33 @@ All 6 global desktop shortcuts work system-wide (including while minimized to th
 
 ---
 
-## How It Works
+## System Requirements & Technical Specs
 
-| Specification | Detail |
+| Specification | Details |
 | --- | --- |
+| **Target Platforms** | Windows 10/11 `x64`, macOS Universal (`arm64` + `x86_64`), Linux `x64`, and Android 10+ Universal (`v0.1.0` live) |
+| **Web Companion Compatibility** | Android & iOS (any modern mobile browser over Same Wi-Fi, zero install) |
 | **Core Stack** | Rust (`std::net`, Win32 native hook & injector) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, `codegen-units = 1`, stripped symbols) |
 | **Keyboard Engine** | 6 Physical & Virtual layouts (English, Bangla Classic/Unicode/Phonetic, Hindi Classic/Phonetic) |
-| **Speech Recognition** | OS/Browser Speech API on Desktop + Android `SpeechRecognizer` (Android 12+ on-device offline fallback; bundled Whisper/Vosk planned) |
-| **Same Wi-Fi LAN Bridge** | Private local Rust HTTP/JSON server (default port `47821`) + QR pairing + embedded Mobile Web Companion |
+| **Speech Recognition** | OS/Browser Speech API on Desktop + Android `SpeechRecognizer` (Android 12+ on-device offline fallback) |
+| **Same Wi-Fi LAN Bridge** | Private embedded Rust HTTP/JSON server (default port `47821`) + QR pairing |
 | **Cloud Storage Required** | None (0 bytes uploaded to Zonu.Win servers) |
-| **Telemetry / Analytics** | None (0 tracking requests; lightweight `/version.json` update check only) |
+| **Telemetry / Analytics** | None (0 tracking requests; lightweight `/version.json` update manifest check only) |
 | **Publisher** | Zonu.Win (Zonu Organisation) |
 
-Read the full technical blueprint in [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
+---
+
+## Platform Roadmap
+
+| Platform | Status | Formats |
+| --- | :---: | --- |
+| **Windows 10/11 (`x64`)** | **Available (`v0.1.0`)** | Setup `.exe`, MSI `.msi`, Portable `.exe` |
+| **macOS Universal (`arm64` + `x86_64`)** | **Available (`v0.1.0`)** | Universal `.dmg` |
+| **Linux (`x64`)** | **Available (`v0.1.0`)** | `.deb`, `.rpm`, `.AppImage` |
+| **Android 10+ (`Universal`)** | **Available (`v0.1.0`)** | Universal `.apk` (`arm64-v8a`, `armeabi-v7a`, `x86_64`) |
+| **Mobile Web Companion** | **Available Now** | Any modern Android/iOS browser (Same Wi-Fi) |
+| **Bundled Desktop Offline Speech** | **Planned** | Optional local Whisper / Vosk desktop speech models |
 
 ---
 
@@ -218,7 +315,7 @@ Read the full technical blueprint in [`docs/ARCHITECTURE.md`](./docs/ARCHITECTUR
 <details>
 <summary><b>Is Zonu Voice free? Is it open source?</b></summary>
 
-Yes, **100% Freeware** — free forever for personal, academic, studio, and commercial use with zero ads, zero paywalls, and zero subscriptions. The software is **closed-source**; this repository publishes official compiled releases, documentation, checksums, and issue tracking only.
+Yes, **100% Freeware** — free forever for personal, educational, studio, and commercial use with zero ads, zero paywalls, and zero subscriptions. The software is **closed-source**; this repository publishes official compiled releases, documentation, checksums, and issue tracking only.
 
 </details>
 
@@ -260,11 +357,11 @@ Read all 15 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | --- | --- |
 | [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (multi-script typing, Phone-to-PC mic, Floating Overlays, Android IME) |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 6-chapter reference & controls guide for Desktop and Android |
-| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Visual walkthrough showcase (Desktop & Mobile interfaces) |
-| [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust native hook, Tauri v2 shell, Same Wi-Fi LAN bridge & privacy layers |
+| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 8-screen visual walkthrough & option descriptions (Desktop & Mobile) |
+| [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust native hook, Tauri v2 shell, Same Wi-Fi LAN bridge & privacy matrix |
 | [`docs/FAQ.md`](./docs/FAQ.md) | 15 detailed answers on layouts, voice engines, Wi-Fi pairing, licensing & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v0.1.0` multi-platform highlights |
-| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows, macOS, Linux & Android binaries |
+| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows, macOS, Linux & Android `v0.1.0` binaries |
 | [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting, privacy guarantees & SHA-256 verification policy |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Community guidelines for bug reports, feature requests & release verification |
 | [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) | Contributor Covenant v2.1 community standards |
