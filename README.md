@@ -13,7 +13,7 @@
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[What Is Zonu Voice?](#what-is-zonu-voice) · [Use Cases](#what-can-you-use-zonu-voice-for) · [Downloads](#cross-platform-downloads--availability) · [Install & Verify](#quick-install--integrity-verification) · [Shortcuts](#global-desktop-shortcuts) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-voice/discussions) · [Official Website](https://voice.zonu.win/)
+[What Is Zonu Voice?](#what-is-zonu-voice) · [Use Cases](#what-can-you-use-zonu-voice-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Install & Verify](#quick-install--integrity-verification) · [Shortcuts](#global-desktop-shortcuts) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-voice/discussions) · [Official Website](https://voice.zonu.win/)
 
 <br />
 
@@ -117,7 +117,67 @@ sha256sum -c SHA256SUMS.txt
 
 ## Interface & Screenshots
 
-> **Screenshots Coming Shortly:** Official Desktop (Light & Dark), Floating Keyboard, Only Voice Pill, Same Wi-Fi Connect QR, Engine Settings, and Android IME screenshots will be added to [`.github/assets/screenshots/`](./.github/assets/screenshots/) and showcased in [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md).
+Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Connect & Android Companion interface — click any image to zoom, or open the [full 8-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
+
+### Voice & Keyboard — Light & Dark Mode
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/01-voice-and-keyboard-light.png" alt="Voice & Keyboard — Light Mode" /><br />
+      <sub><b>Light Mode</b> — Multi-script Physical/Virtual keyboard, live suggestions strip, <code>Phone QR</code>, <code>Voice Type</code>, and System Tray controls.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/02-voice-and-keyboard-dark.png" alt="Voice & Keyboard — Dark Mode & Compact Sidebar" /><br />
+      <sub><b>Dark Mode &amp; Compact Sidebar</b> — High-contrast low-glare theme with collapsible icon-only navigation rail and full dark keyboard.</sub>
+    </td>
+  </tr>
+</table>
+
+### Only Voice Pill & Same Wi-Fi Phone-to-PC Bridge
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/03-only-voice-floating-mode.png" alt="Only Voice Floating Mode" /><br />
+      <sub><b>Only Voice Floating Mode</b> — Slim draggable voice pill with 5-second auto-hiding controls, <code>BN-1</code> Bangla Classic live transcript &amp; <code>Float Only Voice</code>.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/04-same-wifi-connect-lan.png" alt="Same Wi-Fi Connect — LAN Bridge & QR Pairing" /><br />
+      <sub><b>Same Wi-Fi Connect (LAN Only)</b> — Local Rust HTTP/JSON bridge, pairing code, QR code, zero-install Mobile Web Companion URL &amp; 3-step guide.</sub>
+    </td>
+  </tr>
+</table>
+
+### Android Companion & Floating Virtual Keyboard
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/05-android-companion-preview.png" alt="Android Companion & Standalone IME Preview" /><br />
+      <sub><b>Android Companion &amp; IME Preview</b> — Touch-compact mobile keyboard, live suggestions, integrated mic &amp; <code>Switch Mode</code> between IME and PC link.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/06-floating-keyboard-overlay.png" alt="Floating Virtual Keyboard Overlay" /><br />
+      <sub><b>Floating Virtual Keyboard</b> — Detachable 8-direction resizable desktop keyboard that floats above any app while the main window minimizes.</sub>
+    </td>
+  </tr>
+</table>
+
+### Engine Settings & About / Runtime Specs
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/07-engine-settings-layouts.png" alt="Engine Settings — Keyboard & Language Layouts" /><br />
+      <sub><b>Engine Settings</b> — 5 clean sub-tabs covering Default &amp; Permissions, 6 Bangla/Hindi/English layouts, Voice &amp; Mic Timer, System &amp; Wi-Fi, and 6 Global Shortcuts.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/08-about-updates-and-specs.png" alt="About, Updates & Runtime Specifications" /><br />
+      <sub><b>About, Updates &amp; Specs</b> — Built-in User Guide, Privacy &amp; License viewer, live Rust + Tauri v2 runtime diagnostics, SHA-256 verified support &amp; feedback composer.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
