@@ -1,10 +1,22 @@
 # Official SHA-256 checksums for Zonu Voice v0.1.0 release binaries
-# Checksums will be published here and in https://voice.zonu.win/version.json upon release publication.
+# Published alongside https://voice.zonu.win/version.json
 #
 # Verify locally on Windows (PowerShell):
-#   Get-FileHash .\zonu-voice-standalone.exe -Algorithm SHA256
-#   Get-FileHash .\zonu-voice-setup.exe -Algorithm SHA256
-#   Get-FileHash .\zonu-voice.msi -Algorithm SHA256
+#   Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64-Portable.exe -Algorithm SHA256
+#   Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64-Setup.exe -Algorithm SHA256
+#   Get-FileHash .\Zonu-Voice-0.1.0-Windows-x64.msi -Algorithm SHA256
 #
-# Verify locally on Linux / macOS:
-#   sha256sum Zonu-Voice-0.1.0-Android.apk
+# Verify locally on macOS:
+#   shasum -a 256 Zonu-Voice-0.1.0-macOS-Universal.dmg
+#
+# Verify locally on Linux / Android:
+#   sha256sum Zonu-Voice-0.1.0-Linux-x64.deb Zonu-Voice-0.1.0-Linux-x64.rpm Zonu-Voice-0.1.0-Linux-x64.AppImage Zonu-Voice-0.1.0-Android.apk
+
+0daaa4679042fc29c31130848c39955b94bea37c0cd9046cb71e99646a729c28  Zonu-Voice-0.1.0-Windows-x64-Setup.exe
+d356b9e65fa1c916d0ef8b6e6e2caff95e0761726773d7b5e96d74b12efd610f  Zonu-Voice-0.1.0-Windows-x64.msi
+dc07526514cee3f26a21858a115f5e5240772c1f790178e9fd9055a7047ad9b0  Zonu-Voice-0.1.0-Windows-x64-Portable.exe
+3fa4948d2d45f8d97305c982a83dcbe6feef2565ad8802300f9e6d565547a2de  Zonu-Voice-0.1.0-macOS-Universal.dmg
+5cf5eb87d2a6ee1199195ea9f7f16fce98a8dc56776b29126e044b2368e8f6e8  Zonu-Voice-0.1.0-Linux-x64.deb
+7b0ab98f1a3b760bc835e3663aaf6d671d0b822722176de55b3400c888a7bbef  Zonu-Voice-0.1.0-Linux-x64.rpm
+37503443f124a1510792e4d7a09d4ad9a4299be1f4694b1f2e9418a4c059b73f  Zonu-Voice-0.1.0-Linux-x64.AppImage
+0efae361cab1c7e17e36738d30bcf89a013b9acdf66bbd80d057cb7c0d41b169  Zonu-Voice-0.1.0-Android.apk
