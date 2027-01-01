@@ -209,10 +209,10 @@ Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Con
 | --- | --- |
 | **1. Voice & Keyboard Workspace** | Primary multi-script editor with 6 Physical & Virtual layouts (**English**, **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, **Hindi Phonetic**), context-aware conjuncts, localized next-word suggestions, double-tap **Shift-Lock**, fixed-height Number Pad, emoji/symbols, clipboard history, and text-editing cursor pad. |
 | **2. Only Voice Floating Pill** | Ultra-slim floating microphone capsule on desktop (5-second auto-hiding controls + one-click System Tray button) and mobile long-press **Curved 3-Action Voice Arc** (**Close**, **Backspace**, **Expand**). |
-| **3. Same Wi-Fi Connect (LAN Bridge)** | Embedded Rust `std::net` local HTTP/JSON server (port `47821`) with instant QR code pairing, zero-install **Mobile Web Companion** for Android & iOS browsers, and bidirectional PC-to-phone mic control with optional **Same Wi-Fi Only (LAN Lock)**. |
+| **3. Same Wi-Fi Connect & Direct Mic (LAN Bridge)** | Embedded Rust `std::net` local HTTP/JSON + PCM server (port `47821`) with instant QR code pairing, zero-install **Mobile Web Companion** for Android & iOS browsers, remote voice typing (`Ctrl+Alt+M`), and **Direct Mic (`Ctrl+Alt+D`)** streaming phone audio into a virtual audio cable (VB-Cable, BlackHole, PipeWire) for ChatGPT Voice, Discord, Zoom & OBS with adaptive silence auto-stop. |
 | **4. Android Companion & IME** | Native Android 10+ Universal app & system IME with touch-compact Bangla/Hindi/English grids, 2-step IME setup wizard, Android 12+ on-device offline speech fallback, and low-power mobile engine. |
 | **5. Floating Virtual Keyboard** | Detachable, 8-direction resizable desktop keyboard overlay with **Minimize App & Keep Keyboard** so you can type into any external application while the main dashboard stays in the System Tray. |
-| **6. Sub-Tabbed Engine Settings** | 5 organized tabs covering **Default & Permissions**, **Keyboard & Layouts**, **Voice & Mic Timer** (Continuous Listening, Mic Sound, Auto-Stop Timer), **System & Wi-Fi** (Day/Dark theme, Autostart, Tray, LAN Lock), and **6 Global Desktop Shortcuts**. |
+| **6. Sub-Tabbed Engine Settings** | 6 organized tabs covering **Default & Permissions**, **Keyboard & Layouts**, **Voice & Mic Timer** (Continuous Listening, Mic Sound, Auto-Stop Timer), **Direct Mic** (Auto-Stop on Silence `1–600s` & adaptive Background Noise Filter: Quiet Room / Normal / Noisy Room), **System & Wi-Fi** (Day/Dark theme, Autostart, Tray, LAN Lock), and **7 Global Desktop Shortcuts**. |
 | **7. Built-In About & Offline Guide** | Embedded offline User Guide, Privacy Policy, Freeware License terms, live Rust + Tauri v2 runtime diagnostics, SHA-256 verified voluntary donation details, and release update checker. |
 | **8. Security & Privacy Core** | Zero keystroke logging, zero analytics SDKs, zero Zonu cloud servers, Win32 `ShellExecuteW` safe URL launching, per-user single-instance mutex, and SHA-256 verified multi-platform releases. |
 
@@ -256,7 +256,7 @@ flowchart LR
 ### Use Your Android Phone as a Wireless PC Microphone
 1. Connect your PC and phone to the **same local Wi-Fi router**.
 2. Open **Same Wi-Fi Connect** on your PC to display the local QR code and pairing code.
-3. Scan the QR code with the **Zonu Voice Android app** (or open the **Mobile Web Companion** URL in any mobile browser) and dictate straight into your PC cursor.
+3. Scan the QR code with the **Zonu Voice Android app** (or open the **Mobile Web Companion** URL in any mobile browser). Press `Ctrl+Alt+M` to dictate directly into your PC cursor, or press `Ctrl+Alt+D` for **Direct Mic** (streams phone audio into VB-Audio Virtual Cable / BlackHole / PipeWire for ChatGPT Voice, Discord, Zoom & OBS with zero typing).
 
 ### Set Up Zonu Voice Keyboard on Android
 1. Install `Zonu-Voice-0.1.0-Android.apk` and open **Engine Settings → Default & Permissions**.
@@ -267,12 +267,13 @@ flowchart LR
 
 ## Global Desktop Shortcuts
 
-All 6 global desktop shortcuts work system-wide (including while minimized to the **System Tray**) and can be customized anytime in **Engine Settings → Keyboard Shortcuts**:
+All 7 global desktop shortcuts work system-wide (including while minimized to the **System Tray**) and can be customized anytime in **Engine Settings → Keyboard Shortcuts**:
 
 | Shortcut (Default) | Action |
 | --- | --- |
 | `Ctrl+Alt+L` | **Switch Language / Layout** — Cycle through your enabled keyboard layouts |
 | `Ctrl+Alt+M` | **Toggle Microphone** — Start or stop voice typing (triggers paired phone mic if connected) |
+| `Ctrl+Alt+D` | **Direct Mic (Phone → PC Apps)** — Stream paired phone audio into virtual mic for ChatGPT Voice, Discord, Zoom & OBS without typing |
 | `Ctrl+Alt+V` | **Only Voice Floating Bar** — Toggle the compact floating voice pill |
 | `Ctrl+Alt+K` | **Open Virtual Keyboard** — Restore the app and open the virtual on-screen keyboard |
 | `Ctrl+Alt+F` | **Toggle Floating Keyboard** — Detach or restore the resizable desktop floating keyboard |
