@@ -43,7 +43,7 @@ Designed as a true **cross-platform ecosystem** for **Windows 10/11 (`x64`)**, *
 | **Paid Bangla / Hindi Typing Suites** | 6 built-in Physical & Virtual layouts for English, Bangla, and Hindi with smart conjunct hints, Shift-Lock, and system-wide physical remapping — **100% free forever**. |
 | **Windows On-Screen Keyboard (OSK)** | An **8-direction resizable Floating Virtual Keyboard** with emoji, symbols, fixed-height Number Pad, clipboard history, text-editing pad, and System Tray docking. |
 | **Cloud Voice Dictation Subscriptions** | Live Bangla, Hindi & English dictation via your device OS/browser speech engine (plus **Android 12+ on-device offline fallback**) with **Auto-Stop Mic Timer** (`2s–30s` or custom `1–300s`) and **0 bytes** sent to Zonu servers. |
-| **WO Mic / Cloud Phone-Mic Bridges** | Built-in **Same Wi-Fi Connect** LAN bridge with instant QR code pairing, embedded **Mobile Web Companion**, and bidirectional PC-to-phone mic control over your local router. |
+| **WO Mic / Cloud Phone-Mic Bridges** | Built-in **Same Wi-Fi Connect** LAN bridge with instant QR code pairing, embedded **Mobile Web Companion**, remote voice typing (`Ctrl+Alt+M`), and **Direct Mic (`Ctrl+Alt+D`)** virtual audio streaming with adaptive silence auto-stop over your local router. |
 
 ---
 
@@ -52,7 +52,7 @@ Designed as a true **cross-platform ecosystem** for **Windows 10/11 (`x64`)**, *
 | Real-World Use Case | How Zonu Voice Helps |
 | --- | --- |
 | **Bangla & Hindi Writers / Journalists**<br /><sub>Fast Multi-Script Drafting</sub> | Switch seamlessly between **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, **Hindi Phonetic**, and **English** with `Ctrl+Alt+L` in any desktop app. |
-| **PC Users Without a Desktop Microphone**<br /><sub>Phone-to-PC Same Wi-Fi Voice</sub> | Scan the PC QR code from your Android phone on the same Wi-Fi router (or open the Mobile Web Companion) and dictate straight into Word, Docs, WhatsApp Web, or browsers with zero cloud lag. |
+| **PC Users Without a Desktop Microphone**<br /><sub>Phone-to-PC Voice & Direct Mic</sub> | Scan the PC QR code from your Android phone on the same Wi-Fi router: dictate straight into Word/Docs/browsers (`Ctrl+Alt+M`) or stream live phone mic audio into ChatGPT Voice, Discord, Zoom & OBS via **Direct Mic** (`Ctrl+Alt+D`) with adaptive silence auto-stop. |
 | **Hands-Free Dictation & Note-Taking**<br /><sub>Only Voice Floating Pill</sub> | Collapse the app into a slim floating mic capsule with 5-second auto-hiding controls, **Continuous Voice Listening**, and **Auto-Stop Mic Timer** so the mic never stays open unintentionally. |
 | **Touchscreens, Tablets & Accessibility**<br /><sub>Floating Virtual Keyboard</sub> | Detach a resizable on-screen keyboard with **Double-Tap Shift-Lock**, fixed-height Number Pad, cursor arrow pad, and clipboard history while the main app stays minimized in the System Tray. |
 | **Students, Offices & Shared Workstations**<br /><sub>Zero-Install Portable & MSI</sub> | Run the **Standalone Portable `.exe`** from any USB drive or deploy the native **`.msi`**, **`.dmg`**, **`.deb`**, or **`.rpm`** across labs and offices with zero accounts or telemetry. |
@@ -175,7 +175,7 @@ Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Con
   <tr>
     <td width="50%" align="center">
       <img src=".github/assets/screenshots/07-engine-settings-layouts.png" alt="Engine Settings — Keyboard & Language Layouts" /><br />
-      <sub><b>Engine Settings</b> — 5 clean sub-tabs covering Default &amp; Permissions, 6 Bangla/Hindi/English layouts, Voice &amp; Mic Timer, System &amp; Wi-Fi, and 6 Global Shortcuts.</sub>
+      <sub><b>Engine Settings</b> — 6 clean sub-tabs covering Default &amp; Permissions, 6 Bangla/Hindi/English layouts, Voice &amp; Mic Timer, Direct Mic (Auto-Stop &amp; Noise Filter), System &amp; Wi-Fi, and 7 Global Shortcuts.</sub>
     </td>
     <td width="50%" align="center">
       <img src=".github/assets/screenshots/08-about-updates-and-specs.png" alt="About, Updates & Runtime Specifications" /><br />
@@ -331,6 +331,13 @@ All 6 keyboard layouts, smart suggestions, Floating Keyboard, and Same Wi-Fi Pho
 <summary><b>How does Same Wi-Fi Phone-to-PC voice typing work?</b></summary>
 
 Open **Same Wi-Fi Connect** on your PC to display a local Wi-Fi QR code. Scan it with the Zonu Voice Android app (or open the embedded Mobile Web Companion URL in any mobile browser) on the same Wi-Fi router. Clicking the mic on your PC in any mode remotely activates your phone mic and streams live text straight to your PC with zero cloud relay.
+
+</details>
+
+<details>
+<summary><b>How does Direct Mic (Ctrl+Alt+D) work for ChatGPT Voice, Discord, or Zoom?</b></summary>
+
+Press `Ctrl+Alt+D` (or click **Direct Mic** in **Same Wi-Fi Connect** or the System Tray) to stream live 16 kHz phone microphone audio over local Wi-Fi straight into a virtual audio cable (**VB-Audio Virtual Cable** on Windows, **BlackHole** on macOS, **PipeWire/PulseAudio** on Linux) — zero on-screen typing, zero cloud relay, zero recording. Configure **Auto-Stop on Silence (`1–600s`)** and **Background Noise Filter** (`Quiet Room` / `Normal` / `Noisy Room`) in **Engine Settings → Direct Mic** so streaming stops automatically when silent to save phone battery.
 
 </details>
 

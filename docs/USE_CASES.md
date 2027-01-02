@@ -45,3 +45,12 @@ Practical step-by-step workflows showing how everyday writers, developers, stude
 1. In the Android app, open **Engine Settings → Default & Permissions** and complete the 2-step IME setup (**Enable Zonu Voice IME** → **Select as Default Keyboard**).
 2. Type across any Android app using compact Bangla, Hindi, and English grids with smart conjuncts and word suggestions.
 3. **Long-press the Mic key** to hide the keyboard and switch into the slim floating voice pill with a curved 3-action arc (**Close** to return to keyboard, **Backspace** to erase, **Expand**).
+
+---
+
+## 6. Direct Mic: Using Your Phone as a Live Mic for ChatGPT Voice, Discord, Zoom & OBS
+
+1. Pair your Android phone with your PC over **Same Wi-Fi Connect** and install a local virtual audio cable (**VB-Audio Virtual Cable** on Windows, **BlackHole** on macOS, or **PipeWire/PulseAudio** on Linux).
+2. In your PC voice app (ChatGPT Voice, Discord, Zoom, Meet, or OBS), select **CABLE Output (VB-Audio Virtual Cable)** as the microphone input.
+3. Press `Ctrl+Alt+D` (or right-click the Zonu Voice System Tray icon → **Direct Mic**) — live 16 kHz phone audio streams straight to the PC app over local Wi-Fi with zero on-screen typing and zero cloud relay.
+4. Open **Engine Settings → Direct Mic** to set **Auto-Stop on Silence** (`1–600s`) and choose your **Background Noise Filter** (`Quiet Room`, `Normal`, or `Noisy Room`) so the phone mic turns off automatically when you stop speaking even while Zonu Voice is minimized to the System Tray.

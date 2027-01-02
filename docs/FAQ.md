@@ -44,15 +44,17 @@ When **Auto-Stop Mic Timer** is OFF, clicking the mic keeps listening until you 
 ### 10. How does Same Wi-Fi Phone-to-PC voice typing work?
 Open **Same Wi-Fi Connect** on your Windows PC to display a local Wi-Fi QR code. Scan it with the Zonu Voice Android companion (or open the embedded Mobile Web Companion URL) on the same Wi-Fi router to link both devices over a private local HTTP/JSON bridge — no cloud servers, no internet required.
 
-### 11. Can I trigger my phone microphone from my PC keyboard?
-Yes. Once paired over Same Wi-Fi, clicking the microphone button in any PC mode (**Voice & Keyboard**, **Floating Keyboard**, or **Only Voice**) or pressing `Ctrl+Alt+M` automatically activates your paired phone microphone and streams recognized text straight to your PC.
+### 11. Can I trigger my phone microphone from my PC keyboard, or use it in ChatGPT Voice / Discord / Zoom?
+Yes. Once paired over Same Wi-Fi, you have two dedicated modes:
+- **Voice Typing (`Ctrl+Alt+M`):** Activates your paired phone microphone and types recognized Bangla, Hindi, or English text directly at your PC cursor.
+- **Direct Mic (`Ctrl+Alt+D`):** Streams live 16 kHz phone mic audio over local Wi-Fi into a virtual audio cable (**VB-Audio Virtual Cable** on Windows, **BlackHole** on macOS, **PipeWire/PulseAudio** on Linux) so PC voice apps (ChatGPT Voice, Discord, Zoom, OBS) hear your phone as a real mic with zero on-screen typing. You can also configure **Auto-Stop on Silence (`1–600s`)** and **Background Noise Filter** (`Quiet Room` / `Normal` / `Noisy Room`) in **Engine Settings → Direct Mic** to save phone battery.
 
 ---
 
 ## Security, Privacy & Licensing
 
 ### 12. Does Zonu Voice log my keystrokes or upload voice audio to Zonu servers?
-Strictly never. Zonu Voice has zero keystroke logging, zero analytics SDKs, and zero Zonu cloud servers. Local LAN pairing stays inside your home/office Wi-Fi router, and speech recognition uses only your OS/browser provider (or Android 12+ on-device recognition) — never Zonu servers.
+Strictly never. Zonu Voice has zero keystroke logging, zero analytics SDKs, and zero Zonu cloud servers. Local LAN pairing and **Direct Mic (`Ctrl+Alt+D`)** live PCM audio stay strictly inside your home/office Wi-Fi router (port `47821`) with zero recording or disk storage (volatile ~350 ms RAM ring buffer only), local Rust RMS VAD runs 100% on your PC, and speech recognition uses only your OS/browser provider (or Android 12+ on-device recognition) — never Zonu servers.
 
 ### 13. How do I verify my downloaded Zonu Voice installer is authentic?
 Use the built-in Local Browser SHA-256 Verifier on the [Official Download Page](https://voice.zonu.win/download) — or run `Get-FileHash` (Windows), `shasum -a 256` (macOS), or `sha256sum` (Linux) — and compare the digest against [`SHA256SUMS.txt`](../SHA256SUMS.txt) or the [Official Release Manifest](https://voice.zonu.win/version.json). Everything hashes inside browser memory with `0 bytes` uploaded.
