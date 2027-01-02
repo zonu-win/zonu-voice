@@ -4,7 +4,7 @@
 
 # Zonu Voice
 
-**Multi-script Bangla, Hindi & English keyboard, OS/on-device voice typing, resizable Floating Overlays & Same Wi-Fi Phone-to-PC microphone bridge — 100% free forever.**
+**Multi-script Bangla, Hindi & English keyboard, OS/on-device voice typing, resizable Floating Overlays, Same Wi-Fi Phone-to-PC dictation & Direct Mic (`Ctrl+Alt+D`) live wireless PC microphone — 100% free forever.**
 
 [![Version](https://img.shields.io/badge/Version-v0.1.0-059669?style=for-the-badge)](https://github.com/zonu-win/zonu-voice/releases)
 [![Downloads](https://img.shields.io/github/downloads/zonu-win/zonu-voice/total?style=for-the-badge&color=0ea5e9&label=Downloads)](https://github.com/zonu-win/zonu-voice/releases)
@@ -32,7 +32,7 @@
 
 **Zonu Voice** is a lightweight, privacy-first **multi-script keyboard, voice dictation suite, and Same Wi-Fi Phone-to-PC microphone companion** built with **Rust** and **Tauri v2** by **Zonu.Win (Zonu Organisation)**. Instead of juggling separate typing tools, cloud dictation subscriptions, and third-party phone-mic utilities, Zonu Voice combines everything into one fast, native, zero-telemetry desktop and mobile suite.
 
-Type naturally across **6 built-in layouts** (**English**, **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, and **Hindi Phonetic**) using either **Physical** hardware remapping or a **Virtual** touch grid with context-aware conjuncts, vowel signs, next-word suggestions, double-tap Shift-Lock, and a fixed-height Number Pad. Dictate hands-free with **Auto-Stop Mic Timer**, detach an **8-direction resizable Floating Virtual Keyboard** or slim **Only Voice** pill above any app, or pair your **Android phone over Same Wi-Fi** via QR code to stream live voice text straight into your PC cursor with zero cloud relay.
+Type naturally across **6 built-in layouts** (**English**, **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, and **Hindi Phonetic**) using either **Physical** hardware remapping or a **Virtual** touch grid with context-aware conjuncts, vowel signs, next-word suggestions, double-tap Shift-Lock, and a fixed-height Number Pad. Dictate hands-free with **Auto-Stop Mic Timer**, detach an **8-direction resizable Floating Virtual Keyboard** or slim **Only Voice** pill above any app, or pair your **Android phone over Same Wi-Fi** via QR code — either to dictate live text into your PC cursor (`Ctrl+Alt+M`) or to stream your phone strictly as a **Direct Mic (`Ctrl+Alt+D`)** live wireless microphone into PC voice apps (**ChatGPT Voice**, **Discord**, **Zoom**, **Meet**, **OBS**) via a virtual audio cable with **Auto-Stop on Silence (`1–600s`)**, **Background Noise Filter** (`Quiet Room / Normal / Noisy Room`), and zero cloud relay.
 
 Designed as a true **cross-platform ecosystem** for **Windows 10/11 (`x64`)**, **macOS Universal (Apple Silicon & Intel)**, **Linux (`x64` — `.deb`, `.rpm`, `.AppImage`)**, and **Android 10+ Universal (`.apk`)**, Zonu Voice also includes a zero-install **Mobile Web Companion** served straight from your PC over local Wi-Fi.
 
@@ -195,7 +195,9 @@ Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Con
 | **Bangla + Hindi + English (6 Layouts)** | Yes (Physical & Virtual) | Usually 1 language | Limited layouts | No |
 | **8-Direction Resizable Floating Keyboard** | Yes (with Tray docking) | Rare | Basic fixed OSK | No |
 | **Slim Only Voice Floating Pill** | Yes (5s auto-hide) | No | Basic bar | No |
-| **Same Wi-Fi Phone-to-PC Voice Bridge** | Yes (QR + Web Companion) | No | No | Often cloud/drivers |
+| **Same Wi-Fi Phone-to-PC Voice Typing** | Yes (QR + Web Companion) | No | No | Often cloud/drivers |
+| **Direct Mic (`Ctrl+Alt+D` — Live Phone Mic for ChatGPT / Discord / Zoom)** | Yes (LAN PCM + Virtual Cable, 0 typing) | No | No | Paid / Ads / Cloud |
+| **Adaptive Silence Auto-Stop & Noise Filter** | Yes (`1–600s`, Quiet/Normal/Noisy) | No | No | Rare |
 | **Auto-Stop Mic Timer (`1–300s`)** | Yes (Settings + Toolbar) | No | No | Rare |
 | **Cross-Platform (Win / Mac / Linux / Android)** | Yes (`v0.1.0` live) | Mostly Windows only | OS-locked | Partial |
 | **Zero Telemetry & Zero Keystroke Logging** | Yes | Varies | OS telemetry | Often ad-supported |
@@ -203,18 +205,19 @@ Explore the real **Zonu Voice v0.1.0** desktop, Floating Overlay, Same Wi-Fi Con
 
 ---
 
-## Complete Feature Overview (All 8 Modules)
+## Complete Feature Overview (All 9 Modules)
 
 | Module | What It Does |
 | --- | --- |
 | **1. Voice & Keyboard Workspace** | Primary multi-script editor with 6 Physical & Virtual layouts (**English**, **Bangla Classic**, **Bangla Unicode**, **Bangla Phonetic**, **Hindi Classic**, **Hindi Phonetic**), context-aware conjuncts, localized next-word suggestions, double-tap **Shift-Lock**, fixed-height Number Pad, emoji/symbols, clipboard history, and text-editing cursor pad. |
 | **2. Only Voice Floating Pill** | Ultra-slim floating microphone capsule on desktop (5-second auto-hiding controls + one-click System Tray button) and mobile long-press **Curved 3-Action Voice Arc** (**Close**, **Backspace**, **Expand**). |
-| **3. Same Wi-Fi Connect & Direct Mic (LAN Bridge)** | Embedded Rust `std::net` local HTTP/JSON + PCM server (port `47821`) with instant QR code pairing, zero-install **Mobile Web Companion** for Android & iOS browsers, remote voice typing (`Ctrl+Alt+M`), and **Direct Mic (`Ctrl+Alt+D`)** streaming phone audio into a virtual audio cable (VB-Cable, BlackHole, PipeWire) for ChatGPT Voice, Discord, Zoom & OBS with adaptive silence auto-stop. |
-| **4. Android Companion & IME** | Native Android 10+ Universal app & system IME with touch-compact Bangla/Hindi/English grids, 2-step IME setup wizard, Android 12+ on-device offline speech fallback, and low-power mobile engine. |
-| **5. Floating Virtual Keyboard** | Detachable, 8-direction resizable desktop keyboard overlay with **Minimize App & Keep Keyboard** so you can type into any external application while the main dashboard stays in the System Tray. |
-| **6. Sub-Tabbed Engine Settings** | 6 organized tabs covering **Default & Permissions**, **Keyboard & Layouts**, **Voice & Mic Timer** (Continuous Listening, Mic Sound, Auto-Stop Timer), **Direct Mic** (Auto-Stop on Silence `1–600s` & adaptive Background Noise Filter: Quiet Room / Normal / Noisy Room), **System & Wi-Fi** (Day/Dark theme, Autostart, Tray, LAN Lock), and **7 Global Desktop Shortcuts**. |
-| **7. Built-In About & Offline Guide** | Embedded offline User Guide, Privacy Policy, Freeware License terms, live Rust + Tauri v2 runtime diagnostics, SHA-256 verified voluntary donation details, and release update checker. |
-| **8. Security & Privacy Core** | Zero keystroke logging, zero analytics SDKs, zero Zonu cloud servers, Win32 `ShellExecuteW` safe URL launching, per-user single-instance mutex, and SHA-256 verified multi-platform releases. |
+| **3. Same Wi-Fi Connect (LAN Bridge)** | Embedded Rust `std::net` local HTTP/JSON + PCM server (port `47821`) with instant QR code pairing, zero-install **Mobile Web Companion** for Android & iOS browsers, and remote voice typing (`Ctrl+Alt+M`) directly into any PC cursor with zero cloud relay. |
+| **4. Direct Mic — Phone → PC Live Virtual Microphone (`Ctrl+Alt+D`)** | Turns your paired phone into a pure wireless PC microphone with **zero on-screen typing** — streams live 16 kHz mono PCM audio over local Wi-Fi straight into a virtual audio cable (**VB-Audio Virtual Cable** on Windows, **BlackHole** on macOS, **PipeWire/PulseAudio** on Linux) for **ChatGPT Voice**, **Discord**, **Zoom**, **Meet**, and **OBS**. Includes **Auto-Stop on Silence (`1–600s`)** and **Adaptive Background Noise Filter** (`Quiet Room` / `Normal` / `Noisy Room`) to save phone battery even while minimized to the System Tray. |
+| **5. Android Companion & IME** | Native Android 10+ Universal app & system IME with touch-compact Bangla/Hindi/English grids, 2-step IME setup wizard, Android 12+ on-device offline speech fallback, and low-power mobile engine. |
+| **6. Floating Virtual Keyboard** | Detachable, 8-direction resizable desktop keyboard overlay with **Minimize App & Keep Keyboard** so you can type into any external application while the main dashboard stays in the System Tray. |
+| **7. Sub-Tabbed Engine Settings** | 6 organized tabs covering **Default & Permissions**, **Keyboard & Layouts**, **Voice & Mic Timer** (Continuous Listening, Mic Sound, Auto-Stop Timer), **Direct Mic** (Auto-Stop on Silence `1–600s` & adaptive Background Noise Filter: Quiet Room / Normal / Noisy Room), **System & Wi-Fi** (Day/Dark theme, Autostart, Tray, LAN Lock), and **7 Global Desktop Shortcuts**. |
+| **8. Built-In About & Offline Guide** | Embedded offline User Guide, Privacy Policy, Freeware License terms, live Rust + Tauri v2 runtime diagnostics, SHA-256 verified voluntary donation details, and release update checker. |
+| **9. Security & Privacy Core** | Zero keystroke logging, zero analytics SDKs, zero Zonu cloud servers, RAM-only Direct Mic PCM ring buffer (~350 ms, zero disk recording, 100% local Rust RMS VAD), Win32 `ShellExecuteW` safe URL launching, per-user single-instance mutex, and SHA-256 verified multi-platform releases. |
 
 ---
 
@@ -226,18 +229,22 @@ flowchart LR
     K["Physical & Virtual\n6-Layout Engine"]
     R["Rust Core\n(Hook + Injector + LAN Server)"]
     OV["Floating Keyboard &\nOnly Voice Pill"]
-    LAN["Local Wi-Fi Bridge\n(HTTP/JSON Port 47821)"]
+    LAN["Local Wi-Fi Bridge\n(HTTP/JSON + PCM Port 47821)"]
+    DM["Direct Mic Bridge\n(Virtual Cable + Local RMS VAD)"]
   end
 
   PH["Android App / IME\nor Mobile Web Browser"]
   OS["OS / On-Device\nSpeech Engine"]
   APP["Any Active App\n(Word, Browser, Chat, IDE)"]
+  VAPP["PC Voice Apps\n(ChatGPT Voice, Discord, Zoom, OBS)"]
 
   K --> R
   OV --> R
   R --> APP
   PH <-->|"Same Wi-Fi LAN Only\n(QR Pairing · 0 Cloud)"| LAN
-  LAN <--> R
+  LAN <-->|"Voice Typing (Ctrl+Alt+M)"| R
+  LAN -->|"Direct Mic PCM (Ctrl+Alt+D)"| DM
+  DM -->|"Live Audio · 0 Typing"| VAPP
   PH -. "Dictation" .-> OS
   R -. "Desktop Dictation" .-> OS
 ```
@@ -291,7 +298,8 @@ All 7 global desktop shortcuts work system-wide (including while minimized to th
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, `codegen-units = 1`, stripped symbols) |
 | **Keyboard Engine** | 6 Physical & Virtual layouts (English, Bangla Classic/Unicode/Phonetic, Hindi Classic/Phonetic) |
 | **Speech Recognition** | OS/Browser Speech API on Desktop + Android `SpeechRecognizer` (Android 12+ on-device offline fallback) |
-| **Same Wi-Fi LAN Bridge** | Private embedded Rust HTTP/JSON server (default port `47821`) + QR pairing |
+| **Same Wi-Fi LAN Bridge** | Private embedded Rust HTTP/JSON + PCM server (default port `47821`) + QR pairing |
+| **Direct Mic Audio Bridge** | 16 kHz mono PCM over local LAN → Virtual Audio Cable (VB-Cable / BlackHole / PipeWire), ~350 ms volatile RAM ring buffer (0 recording), 100% local Rust adaptive RMS VAD (`1–600s` auto-stop, Quiet/Normal/Noisy) |
 | **Cloud Storage Required** | None (0 bytes uploaded to Zonu.Win servers) |
 | **Telemetry / Analytics** | None (0 tracking requests; lightweight `/version.json` update manifest check only) |
 | **Publisher** | Zonu.Win (Zonu Organisation) |

@@ -37,7 +37,8 @@ A complete 8-screen tour of **Zonu Voice v0.1.0** — covering the native **Voic
 
 ![Same Wi-Fi Connect — LAN Bridge & QR Pairing](../.github/assets/screenshots/04-same-wifi-connect-lan.png)
 
-- **Private Local HTTP/JSON Bridge** — Displays your PC's local LAN address (`192.168.10.198:47821`), secure pairing code (`ZV-3Z4H-HQAJ`), and instant **`Hide QR`** / **`Waiting for Phone`** live status pills.
+- **Private Local HTTP/JSON + PCM Bridge** — Displays your PC's local LAN address (`192.168.10.198:47821`), secure pairing code (`ZV-3Z4H-HQAJ`), and instant **`Hide QR`** / **`Waiting for Phone`** live status pills.
+- **Voice Typing (`Ctrl+Alt+M`) & Direct Mic (`Ctrl+Alt+D`)** — Dictate recognized text directly into your PC cursor, or toggle **Direct Mic** to stream live 16 kHz phone mic audio straight into a virtual audio cable (**VB-Audio Virtual Cable**, **BlackHole**, or **PipeWire/PulseAudio**) for ChatGPT Voice, Discord, Zoom & OBS with zero on-screen typing.
 - **Zero-Install Mobile Web Companion** — Built-in local companion URL (`http://<pc-ip>:47821/companion?code=...`) so any Android or iOS phone can pair via browser or the dedicated Android APK over the same Wi-Fi router with zero cloud relay.
 - **Live Cursor Injection Test & 3-Step Guide** — Built-in **`Send EN`**, **`Send BN`**, and **`Send HI`** test triggers plus a clean 3-step **Quick Pairing Guide**.
 
@@ -65,7 +66,7 @@ A complete 8-screen tour of **Zonu Voice v0.1.0** — covering the native **Voic
 
 ![Engine Settings — Keyboard & Language Layouts](../.github/assets/screenshots/07-engine-settings-layouts.png)
 
-- **5 Organized Sub-Tabs** — Cleanly separated into **`Default & Permissions`**, **`Keyboard & Layouts`**, **`Voice & Mic Timer`**, **`System & Wi-Fi`**, and **`Keyboard Shortcuts`**.
+- **6 Organized Sub-Tabs** — Cleanly separated into **`Default & Permissions`**, **`Keyboard & Layouts`**, **`Voice & Mic Timer`**, **`Direct Mic`** (Auto-Stop on Silence `1–600s` & Background Noise Filter: Quiet Room / Normal / Noisy Room), **`System & Wi-Fi`**, and **`Keyboard Shortcuts`** (7 customizable desktop hotkeys).
 - **6 Built-In Multi-Script Layouts** — Enable or disable **English**, **Bangla (Classic)**, **Bangla (Unicode)**, **Bangla (Phonetic)**, **Hindi (Classic)**, and **Hindi (Phonetic)** individually so only your preferred layouts appear in the quick switcher.
 - **System-Wide Physical Keyboard Remapping** — Toggle hardware keyboard remapping across all desktop apps with zero lag.
 
